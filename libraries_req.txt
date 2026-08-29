@@ -1,0 +1,8 @@
+beautifulsoup4
+bs4
+matplotlib
+numpy
+pandas
+pyparsing
+requests
+urllib3
